@@ -1,0 +1,1 @@
+echo "I have fixed most of my issues with github and can now show my progress"
